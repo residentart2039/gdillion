@@ -470,8 +470,8 @@ const meter=()=>{const pc=Math.min(100,Math.round(total/(PER*100)*100));$('meter
 
 // ---------- Unlimited unlock (one-time $3 through Stripe) ----------
 // Fill in both lines below to turn the paywall on. While either is empty, Unlimited stays free for everyone.
-const PAY_URL='';      // your Stripe Payment Link, like https://buy.stripe.com/abc123
-const VERIFY_URL='';   // your verify function, like https://yoursite.netlify.app/.netlify/functions/verify
+const PAY_URL='https://buy.stripe.com/test_dRm7sLgnF7et88YfVabMQ01';      // your Stripe Payment Link, like https://buy.stripe.com/abc123
+const VERIFY_URL='https://gdillion.com/.netlify/functions/verify';   // your verify function, like https://yoursite.netlify.app/.netlify/functions/verify
 const PRICE='$3';
 const payOn=()=>!!(PAY_URL&&VERIFY_URL);
 let memUnlock=null;
