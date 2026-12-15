@@ -12,5 +12,6 @@ new Script(code,{filename:'gdillion.js'});
 if(dailyFor('2026-12-14').length!==7)throw new Error('Invalid schedule');
 mkdirSync('public',{recursive:true});
 copyFileSync('index.html','public/index.html');
+copyFileSync('privacy.html','public/privacy.html');
 if(existsSync('ads.txt'))copyFileSync('ads.txt','public/ads.txt');
 console.log('Built GDillion with '+cats.length+' categories.');
