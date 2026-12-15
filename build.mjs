@@ -1,4 +1,4 @@
-import {readFileSync, mkdirSync, copyFileSync} from 'node:fs';
+import {readFileSync, mkdirSync, copyFileSync, existsSync} from 'node:fs';
 import {Script} from 'node:vm';
 import {dailyFor} from './shared/schedule.mjs';
 
@@ -12,4 +12,5 @@ new Script(code,{filename:'gdillion.js'});
 if(dailyFor('2026-12-14').length!==7)throw new Error('Invalid schedule');
 mkdirSync('public',{recursive:true});
 copyFileSync('index.html','public/index.html');
+if(existsSync('ads.txt'))copyFileSync('ads.txt','public/ads.txt');
 console.log('Built GDillion with '+cats.length+' categories.');
