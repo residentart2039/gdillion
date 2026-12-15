@@ -8,3 +8,8 @@
 
 [functions]
   node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/gdillion.html"
+  to = "/"
+  status = 301
